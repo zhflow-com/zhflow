@@ -1,3 +1,5 @@
+**简体中文 | [English](README_EN.md)**
+
 <p align="center">
   <img src="docs/images/hero.jpg" width="420" alt="智流 Zhiliu：网页编辑器 · AI 助手 · 控件树点击器">
 </p>
@@ -87,10 +89,14 @@
 
 ## 仓库说明
 
-| 仓库 | 内容 |
-|------|------|
-| 本仓库 | 产品文档、发布与反馈 |
-| [zhflow-scripts](https://github.com/zhflow-com/zhflow-scripts) | 开源示例脚本（仅系统级场景，MIT） |
+| 项 | 地址 |
+|----|------|
+| 官网 | https://www.zhflow.com |
+| 文档（含第三方组件清单与许可说明） | https://www.zhflow.com/docs/license/ |
+| AI/LLM 索引文件 | https://www.zhflow.com/llms.txt |
+| 下载 | [Releases](https://github.com/zhflow-com/zhflow/releases) |
+
+本仓库托管产品文档与发布。示例脚本将以 MIT 协议在本账号下开源（仓库上线后在此更新链接）。
 
 ## License
 
