@@ -96,8 +96,10 @@
 | AI/LLM 索引文件 | https://www.zhflow.com/llms.txt |
 | 官方 QQ 群 | 595497997 |
 | 下载 | [Releases](https://github.com/zhflow-com/zhflow/releases) |
+| 示例脚本（MIT 开源） | [zhflow-scripts](https://github.com/zhflow-com/zhflow-scripts) |
+| 国内镜像（Gitee） | https://gitee.com/q834141748/zhflow |
 
-本仓库托管产品文档与发布。示例脚本将以 MIT 协议在本账号下开源（仓库上线后在此更新链接）。
+本仓库托管产品文档与发布；示例脚本见 zhflow-scripts（仅系统级场景，MIT 协议）。
 
 ## License
 
