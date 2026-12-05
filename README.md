@@ -94,6 +94,7 @@
 | 官网 | https://www.zhflow.com |
 | 文档（含第三方组件清单与许可说明） | https://www.zhflow.com/docs/license/ |
 | AI/LLM 索引文件 | https://www.zhflow.com/llms.txt |
+| 官方 QQ 群 | 595497997 |
 | 下载 | [Releases](https://github.com/zhflow-com/zhflow/releases) |
 
 本仓库托管产品文档与发布。示例脚本将以 MIT 协议在本账号下开源（仓库上线后在此更新链接）。
